@@ -1,6 +1,9 @@
 # Knowledge
 ## BigData related
-### Kafka
+### Kafka (https://github.com/ThinkMoree/knowledge/wiki/Kafka)
 ### Hadoop
 ### Storm
 ### Zookeeper
+
+## related knowledge
+### 直接内存映射
