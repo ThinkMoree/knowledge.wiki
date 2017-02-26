@@ -1,9 +1,9 @@
 # Knowledge
-1. BigData related
-** [Kafka](https://github.com/ThinkMoree/knowledge/wiki/Kafka)
-** [Hadoop]()
-** Storm
-** Zookeeper
+## BigData related
+1. [Kafka](https://github.com/ThinkMoree/knowledge/wiki/Kafka)
+2. [Hadoop]()
+3. Storm
+4. Zookeeper
 
-2. related knowledge
-** [直接内存映射](https://github.com/ThinkMoree/knowledge/wiki/MemoryMap)
+## related knowledge
+1. [直接内存映射](https://github.com/ThinkMoree/knowledge/wiki/MemoryMap)
