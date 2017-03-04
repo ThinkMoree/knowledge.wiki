@@ -7,3 +7,7 @@
 
 ## related knowledge
 1. [直接内存映射](https://github.com/ThinkMoree/knowledge/wiki/MemoryMap)
+
+## Program Language
+1. [Python](https://github.com/ThinkMoree/knowledge/wiki/python)
+2. [C++](https://github.com/ThinkMoree/knowledge/wiki/c++)
