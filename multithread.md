@@ -1,10 +1,9 @@
 多线程是并发编程模式   
-在Python中，多线程是threading模块实现
+在Python中，多线程是threading模块实现    
 **如何使用多线程编程**
 `#coding=utf-8
 import threading
 from time import ctime,sleep
-
 
 def music(func):
     for i in range(2):
