@@ -7,10 +7,12 @@
 启动线程：thread.start()    
 阻塞线程：thread.join()，join的作用是等待该线程运行结束；如果线程A中调用线程B.join()，那么线程A必须等到线程B运行结束后再执行后续动作    
 
-**多线程中的锁 **      
+**多线程中的锁**     
 锁是为了解决资源竞争问题    
-threading.RLock   
+![](http://images2015.cnblogs.com/blog/1053682/201701/1053682-20170115191919322-2003617865.png)
+threading.RLock(可重入锁)   
 RLock允许在同一线程中，锁可以被多次获得(acquire)，RLock中acquire和release必须成对出现    
-threading.Lock       
-互斥锁    
+threading.Lock（互斥锁）       
 GIL    
+
+**线程锁与GIL**    
