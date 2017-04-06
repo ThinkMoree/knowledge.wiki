@@ -7,6 +7,7 @@
 
 ## related knowledge
 1. [直接内存映射](https://github.com/ThinkMoree/knowledge/wiki/MemoryMap)
+2. 高性能IO模型总结
 
 ## Program Language
 1. [Python](https://github.com/ThinkMoree/knowledge/wiki/python)
