@@ -1,9 +1,9 @@
 1. Struts
-2. Spring
+2. Spring、SprintMVC、MyBatis
 3. Hibernate
 4. JVM性能调优
 5. 并发编程
 6. JVM垃圾回收算法
 7. Java并发框架与库
 8. Java内存模型
-关键词：分布式系统/架构、AOP、IO、反射、多线程、序列化、动态代理、分布式、缓存、消息队列
+关键词：分布式系统/架构、AOP、IO、反射、多线程、异步处理、序列化、动态代理、分布式、缓存、消息队列、SOA、消息中间件
