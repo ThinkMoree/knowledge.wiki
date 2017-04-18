@@ -9,6 +9,8 @@
 1. [直接内存映射](https://github.com/ThinkMoree/knowledge/wiki/MemoryMap)
 2. 高性能IO模型总结
 3. 数据库查找性能优化方案
+4. 设计模式
+5. 数据库知识
 
 ## Program Language
 1. [Python](https://github.com/ThinkMoree/knowledge/wiki/python)
